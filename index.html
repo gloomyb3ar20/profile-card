@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>frontend developer Profile Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <article data-testid="test-profile-card">
+
+    <!-- Avatar -->
+    <figure class="avatar-section">
+      <img
+        data-testid="test-user-avatar"
+        src=avatar.jpg.jpg
+        alt="Profile photo of a programmer cat" />
+      <figcaption class="sr-only">profile of bliss michael</figcaption>
+    </figure>
+
+    <div class="profile-info">
+
+      <!-- Name -->
+      <header>
+        <h2 data-testid="test-user-name">Bliss Michael</h2> <!-- 👈 Your name -->
+      </header>
+
+      <!-- Bio -->
+      <p data-testid="test-user-bio">
+        Frontend developer/Artist passionate about accessibility, clean UI,  creative designs,and great user experiences.
+        <!-- 👈 Your bio -->
+      </p>
+
+      <!-- Current time in ms -->
+      <p class="time-row">
+        Current time (ms):
+        <span
+          data-testid="test-user-time"
+          aria-live="polite"
+          aria-atomic="true"
+          id="user-time"
+        ></span>
+      </p>
+
+      <!-- Social Links -->
+      <nav aria-label="Social media links">
+        <ul data-testid="test-user-social-links">
+          <li>
+            
+              <a data-testid="test-user-social-twitter"
+              href="https://x.com/Babybluartz"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Twitter</a>
+          </li>
+          <li>
+            
+              <a data-testid="test-user-social-github"
+              href="https://github.com/gloomyb3ar20"
+              target="_blank"
+              rel="noopener noreferrer"
+            >GitHub</a>
+          </li>
+          <li>
+            
+              <a data-testid="test-user-social-linkedin"
+              href="https://www.linkedin.com/in/bliss-michael-a26672393/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3Bi4MJYsciTJGj5lkL3O9BiA%3D%3D
+              target="_blank"
+              rel="noopener noreferrer"
+            >LinkedIn</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Hobbies -->
+      <section aria-labelledby="hobbies-heading">
+        <h3 id="hobbies-heading">Hobbies</h3>
+        <ul data-testid="test-user-hobbies">
+          <li>Reading</li> <!-- 👈 Your hobbies -->
+          <li>Coding</li>
+          <li>Painting</li>
+        </ul>
+      </section>
+
+      <!-- Dislikes -->
+      <section aria-labelledby="dislikes-heading">
+        <h3 id="dislikes-heading">Dislikes</h3>
+        <ul data-testid="test-user-dislikes">
+          <li>Slow internet</li> <!-- 👈 Your dislikes -->
+          <li>deadlines</li>
+          <li>Stress</li>
+        </ul>
+      </section>
+
+    </div>
+  </article>
+
+  <script src="script.js"></script>
+</body>
+</html>
